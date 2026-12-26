@@ -1,6 +1,6 @@
 ## 🦊 Thanks for checking out my profile!
 
-Name's **Ray** (He / Him), starting my **MSCS at Stanford University** in Autumn 2026. I graduated from the **University of Toronto** in 2026, where I was a Computer Science Specialist.
+Name's **Ray** (He / Him), currently doing **MSCS at Stanford University**, started in Autumn 2026. I previously graduated from the **University of Toronto** in 2026, where I was a Computer Science Specialist.
 
 Previously worked at **AWS Vancouver** as a Software Development Engineer Intern on the **EventBridge** team in Summer 2025.
 
